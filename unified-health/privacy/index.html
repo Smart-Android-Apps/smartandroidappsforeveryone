@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Unified Health</title>
+<meta name="description" content="Unified Health stores your health data only on your phone, encrypted, and never uploads, sells or shares it. It only reads from Health Connect and never writes to it. The app itself goes online only to download your own data from Garmin if you add a Garmin key. Google&#x27;s ML Kit, which reads your documents on the phone, sends Google technical usage data, including identifiers, but not your documents. There are no accounts and no ads or analytics of the app&#x27;s own.">
+<link rel="canonical" href="https://smart-android-apps.github.io/smartandroidappsforeveryone/unified-health/privacy/">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=f03ac9d6">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../mark.svg" alt="" width="32" height="32"><span>Smart Android Apps</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../#apps">Apps</a>
+      <a href="../../privacy/">Privacy</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow policy">
+  <p class="crumbs"><a href="../../">Apps</a> / <a href="../">Unified Health</a> / Privacy policy</p>
+  <h1>Privacy policy for Unified Health</h1>
+  <p class="date">Effective 11 December 2026 · applies to Unified Health for Android (package name com.unifiedhealth)</p>
+  <p class="summary"><strong>In short:</strong> Unified Health stores your health data only on your phone, encrypted, and never uploads, sells or shares it. It only reads from Health Connect and never writes to it. The app itself goes online only to download your own data from Garmin if you add a Garmin key. Google&#x27;s ML Kit, which reads your documents on the phone, sends Google technical usage data, including identifiers, but not your documents. There are no accounts and no ads or analytics of the app&#x27;s own.</p>
+  <h2>What the app stores, and where</h2>
+  <p>Everything is stored only on your phone, in the app's private storage:</p>
+  <ul>
+    <li>the data the app reads from Health Connect and, if you add a Garmin key, from Garmin;</li>
+    <li>what you enter yourself: check-ins, workouts, training plans, goals, injuries and dream notes;</li>
+    <li>documents you add (for example lab reports) and the text recognised in them, including lab results;</li>
+    <li>your settings, such as theme, dashboard layout and preferred data source.</li>
+  </ul>
+  <p>The data is kept in a database encrypted with SQLCipher (AES-256). The database key is itself encrypted by a key
+  in the Android Keystore that cannot be exported from the phone. Document originals are stored as encrypted files
+  (AES-256-GCM). Your settings are stored unencrypted in the app's private storage. The developer never receives any
+  of this data.</p>
+  <p>Data stays until you delete it. Records you delete in Health Connect are also removed from the app at its next
+  sync. Garmin records deleted in the last few days are removed at the next sync; older ones stay until you delete the
+  Garmin data in the app.</p>
+
+  <h2>Health Connect</h2>
+  <p>With your permission, the app reads these types of data from Health Connect: steps, distance, active calories,
+  heart rate, resting heart rate, heart rate variability, sleep, exercise, VO₂ max, weight, body fat, lean body mass,
+  bone mass, basal metabolic rate, respiratory rate and oxygen saturation. If your phone supports it and you allow it,
+  the app also reads in the background and reads data older than 30 days.</p>
+  <p>The app uses this data only for features you see in the app:</p>
+  <ul>
+    <li>your dashboard, trends and metric details;</li>
+    <li>comparing your resting heart rate and HRV with your own baseline;</li>
+    <li>training load and balance, and your goals and weekly summaries;</li>
+    <li>insights, connections between sleep, training and check-ins, and injury charts;</li>
+    <li>counting workouts and nights recorded by several apps only once;</li>
+    <li>the export of your data, when you start it yourself.</li>
+  </ul>
+  <p>It only reads. It never writes to, changes or deletes anything in Health Connect. Health Connect data is never
+  uploaded, sold or shared. You can revoke access at any time in Health Connect or in the app under Data
+  connections.</p>
+
+  <h2>Garmin (optional)</h2>
+  <p>If you choose, the app downloads your own data from Garmin's Personal API. You create a personal API key on
+  Garmin Connect Web and paste it into the app; the app never asks for your Garmin password.</p>
+  <ul>
+    <li><strong>Sent to Garmin:</strong> your key, the access token Garmin issues for it, and which dates and pages of
+      data to download, plus the technical information any internet request carries, such as your IP address.
+      Nothing about you is uploaded.</li>
+    <li><strong>Downloaded:</strong> daily steps, distance, active calories, resting heart rate, stress, Body Battery,
+      respiration and pulse ox; overnight HRV; sleep with stages; weight and body fat; activities with heart rate,
+      distance, calories, VO₂ max and strength sets.</li>
+    <li><strong>When:</strong> when you open the app, and in the background about every four hours while background
+      sync is on and the battery isn't low.</li>
+    <li>The key and token are stored encrypted with the Android Keystore key, never logged and never included in
+      exports. The connection uses HTTPS and trusts only the phone's system certificates.</li>
+    <li>The app keeps a small check file on the phone with the field names and counts of Garmin's replies and any
+      error messages, not your values.</li>
+  </ul>
+  <p>Your data at Garmin is governed by Garmin's own terms and privacy policy.</p>
+
+  <h2>Documents and text recognition</h2>
+  <p>You can add documents with the document scanner, the photo picker, the file picker or your camera app. The
+  originals are stored encrypted on your phone and are never uploaded. Photos you take with your camera app for an
+  import are deleted after the import. Other temporary copies made while importing, such as scanned pages, may stay
+  in the app's private cache until Android clears it.</p>
+
+  <h2>Google ML Kit</h2>
+  <p>Text in documents is recognised with Google ML Kit's text recognition, and the document scanner is ML Kit's
+  document scanner, provided by Google Play services (which may download it the first time you use it). Google's ML
+  Kit terms say that the processing of the input data "fully happens on-device, and ML Kit does not send that data and
+  the resultant outputs to Google servers". Your documents and the text recognised in them are therefore not sent to
+  Google.</p>
+  <p>ML Kit does send Google technical data about its use, from time to time and also in the background. According to
+  <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>, this
+  is:</p>
+  <ul>
+    <li>device information, such as manufacturer, model, Android version and available ML hardware accelerators;</li>
+    <li>the app's package name and version;</li>
+    <li>identifiers: for features provided by Google Play services, such as the document scanner, Google lists a
+      "Device identifier", and for all features per-installation identifiers "that are not intended to uniquely
+      identify a user or physical device";</li>
+    <li>performance metrics such as latency, the API configuration (such as image format and resolution), input and
+      output size, feature version, event type and error codes.</li>
+  </ul>
+  <p>Google says this data is used for diagnostics and usage analytics, encrypted in transit using HTTPS and not
+  transferred to third parties. ML Kit may also "contact Google servers from time to time in order to receive things
+  like bug fixes, updated models and hardware accelerator compatibility information"
+  (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>). Google names no way to turn this off.</p>
+
+  <h2>What leaves your phone</h2>
+  <ul>
+    <li>The Garmin requests described above, only if you add a Garmin key.</li>
+    <li>Google ML Kit's technical data and its update requests, and the scanner download, described above.</li>
+    <li>Links to sources and to Garmin Connect Web open in your browser, outside the app.</li>
+    <li>Exports, if you make them: "Export all data" (a JSON file) and "Export documents" (a ZIP file) are not
+      encrypted and go where you save them. If you choose a cloud folder, your cloud provider stores them.</li>
+  </ul>
+  <p>Apart from these, nothing leaves your phone. Health data and documents are never uploaded, and the app has no
+  accounts and no analytics or advertising of its own.</p>
+
+  <h2>Android backup</h2>
+  <p>The app's data is excluded from Android's cloud backup and from device-to-device transfers, so it stays on this
+  phone.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Health Connect, read only:</strong> the 16 data types listed above, plus reading in the background and
+      reading data older than 30 days, if your phone supports them.</li>
+    <li><strong>Internet:</strong> for the optional Garmin download; Google ML Kit also uses it, as described above.</li>
+    <li><strong>Background work</strong> (network state, wake lock, run at startup, foreground service): added by
+      Android's WorkManager library, which runs the background sync.</li>
+  </ul>
+  <p>The app asks for no camera, location, contacts, microphone or storage permission: documents come only through
+  Android's pickers, the document scanner or your camera app.</p>
+
+  <h2>Not a medical device</h2>
+  <p>Unified Health is for personal wellness and fitness tracking only. It does not diagnose, treat or prevent any
+  condition and is not a medical device. Talk to a health professional about medical questions.</p>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>Settings → Privacy &amp; data → Delete everything</strong> deletes all imported data, documents, lab
+      results, injuries, manual entries, check-ins, goals and settings, removes the Garmin key and the Health Connect
+      permissions, and stops background sync. Your data in Health Connect, Zepp and Garmin is not affected.</li>
+    <li><strong>Data connections → Disconnect</strong> revokes Health Connect access and deletes the data imported from
+      it.</li>
+    <li><strong>Garmin → Remove</strong> deletes the key from the phone, and optionally the imported Garmin data. To stop
+      the key working entirely, also delete it on Garmin Connect Web.</li>
+    <li>Uninstalling the app, or clearing its storage in Android's settings, deletes everything it has stored,
+      including temporary files.</li>
+    <li>Files you exported stay where you saved them until you delete them.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The developer does not collect data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, for example because a new version of the app works differently, the new
+  version is published on this page with a new date.</p>
+
+  <h2>Developer and contact</h2>
+  <p>Unified Health is developed and published by Smart Android Apps.</p>
+  <p>Questions about this policy or your privacy: <a href="mailto:smartandroidappsforeveryone@gmail.com">smartandroidappsforeveryone@gmail.com</a></p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Smart Android Apps</p>
+    <p>Contact: <a href="mailto:smartandroidappsforeveryone@gmail.com">smartandroidappsforeveryone@gmail.com</a> · <a href="../../privacy/">Privacy policies</a></p>
+  </div>
+</footer>
+</body>
+</html>

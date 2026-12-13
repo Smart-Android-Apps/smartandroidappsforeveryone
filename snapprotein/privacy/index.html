@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · SnapProtein</title>
+<meta name="description" content="SnapProtein keeps your food log and meal photos on your phone and never uploads, sells or shares them. Photos are analysed on the phone. The app has no account and no ads or analytics of its own, and its own code makes no network calls. Google&#x27;s ML Kit, which the app uses to recognise food and labels on the phone, sends Google technical usage data, including identifiers, but not your photos or food data.">
+<link rel="canonical" href="https://smart-android-apps.github.io/smartandroidappsforeveryone/snapprotein/privacy/">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css?v=f03ac9d6">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../mark.svg" alt="" width="32" height="32"><span>Smart Android Apps</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../#apps">Apps</a>
+      <a href="../../privacy/">Privacy</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow policy">
+  <p class="crumbs"><a href="../../">Apps</a> / <a href="../">SnapProtein</a> / Privacy policy</p>
+  <h1>Privacy policy for SnapProtein</h1>
+  <p class="date">Effective 11 December 2026 · applies to SnapProtein for Android (package name com.snapprotein.app)</p>
+  <p class="summary"><strong>In short:</strong> SnapProtein keeps your food log and meal photos on your phone and never uploads, sells or shares them. Photos are analysed on the phone. The app has no account and no ads or analytics of its own, and its own code makes no network calls. Google&#x27;s ML Kit, which the app uses to recognise food and labels on the phone, sends Google technical usage data, including identifiers, but not your photos or food data.</p>
+  <h2>What the app stores, and where</h2>
+  <p>Everything is stored only on your phone, in the app's private storage:</p>
+  <ul>
+    <li>your meals: name, time, the foods with their weights and nutrients, and, for photo analyses, the AI's estimate
+      and notes;</li>
+    <li>meal photos, as a smaller copy in the app's private storage, not in your gallery;</li>
+    <li>your favourites, your own foods, your daily targets and the theme.</li>
+  </ul>
+  <p>Photos of nutrition labels are kept in memory only while they are read and are never saved. Your data stays until
+  you delete it. The developer never receives any of it.</p>
+
+  <h2>Meal photos and the AI model</h2>
+  <ul>
+    <li>Meal photos are analysed by Gemini Nano, which runs inside Android's AICore service on your phone. The photo
+      is not uploaded, and there is no cloud fallback.</li>
+    <li>Gemini Nano is downloaded by Android's AICore service when you start the download in the app, not by the
+      app itself.</li>
+    <li>Nutrition labels are read with Google's text recognition, using a model that is built into the app.</li>
+    <li>Photos you take in the app are not saved to your gallery. If you choose a photo from your gallery instead,
+      Android's photo picker gives the app only the photo you choose.</li>
+  </ul>
+
+  <h2>Google ML Kit</h2>
+  <p>The photo analysis (Gemini Nano, through ML Kit's GenAI features) and the label scan (ML Kit text recognition)
+  use Google ML Kit. Google's ML Kit terms say that the processing of the input data "fully happens on-device, and ML
+  Kit does not send that data and the resultant outputs to Google servers". Your photos, the foods recognised in them
+  and the text of labels are therefore not sent to Google.</p>
+  <p>ML Kit does send Google technical data about its use, from time to time and also in the background. According to
+  <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>, this
+  is:</p>
+  <ul>
+    <li>device information, such as manufacturer, model, Android version and available ML hardware accelerators;</li>
+    <li>the app's package name and version;</li>
+    <li>identifiers: for GenAI features Google lists "User, device or other identifiers", and for all features
+      per-installation identifiers "that are not intended to uniquely identify a user or physical device";</li>
+    <li>performance metrics such as latency, the API configuration (such as image format and resolution), input and
+      output size, feature version, event type, error codes and the configured languages.</li>
+  </ul>
+  <p>Google says this data is used for diagnostics and usage analytics, encrypted in transit using HTTPS and not
+  transferred to third parties. ML Kit may also "contact Google servers from time to time in order to receive things
+  like bug fixes, updated models and hardware accelerator compatibility information"
+  (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>). Google names no way to turn this off.</p>
+
+  <h2>What leaves your phone</h2>
+  <ul>
+    <li>Google ML Kit's technical data and its update requests, described above.</li>
+    <li>The Gemini Nano download, which Android's AICore service carries out when you ask for it.</li>
+    <li>The link to Google's ML Kit data disclosure in Settings opens in your browser, outside the app.</li>
+    <li>Exports, if you make them: the export is a JSON file with your meals, favourites, own foods and targets
+      (without photos). It is not encrypted and goes where you save it. If you choose a cloud folder, your cloud
+      provider stores it.</li>
+  </ul>
+  <p>Apart from these, nothing leaves your phone. The app's own code makes no network calls, and it has no account and
+  no analytics or advertising of its own.</p>
+
+  <h2>Android backup</h2>
+  <p>SnapProtein turns off Android's cloud backup for its data. On some phones, Android may still copy the app's data
+  directly to a new phone during a device-to-device transfer. That transfer is done by Android, not by the app, and
+  the developer has no access to it.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Camera:</strong> to photograph meals and nutrition labels. It is optional: without it you can still
+      choose a photo from your gallery or log meals by hand.</li>
+    <li><strong>Connection to Android AICore:</strong> to run Gemini Nano on the phone.</li>
+    <li><strong>Internet:</strong> added by Google ML Kit's data transport library, which sends the technical data
+      described above. The app's own code doesn't use it.</li>
+    <li><strong>Network state:</strong> added by Google ML Kit and by the camera library. The app's own code doesn't
+      use it.</li>
+  </ul>
+  <p>The app asks for no location, contacts, microphone or storage permission.</p>
+
+  <h2>Not medical advice</h2>
+  <p>Estimates from photos are approximate. SnapProtein is not a medical device and gives no dietary advice.</p>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li>Delete a single meal (with its photo), favourite or own food in the app.</li>
+    <li>Settings → Delete all data removes all meals, photos, favourites, your own foods, targets and settings from the
+      phone.</li>
+    <li>Uninstalling the app, or clearing its storage in Android's settings, deletes everything it has stored.</li>
+    <li>Files you exported stay where you saved them until you delete them.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The developer does not collect data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, for example because a new version of the app works differently, the new
+  version is published on this page with a new date.</p>
+
+  <h2>Developer and contact</h2>
+  <p>SnapProtein is developed and published by Smart Android Apps.</p>
+  <p>Questions about this policy or your privacy: <a href="mailto:smartandroidappsforeveryone@gmail.com">smartandroidappsforeveryone@gmail.com</a></p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Smart Android Apps</p>
+    <p>Contact: <a href="mailto:smartandroidappsforeveryone@gmail.com">smartandroidappsforeveryone@gmail.com</a> · <a href="../../privacy/">Privacy policies</a></p>
+  </div>
+</footer>
+</body>
+</html>
